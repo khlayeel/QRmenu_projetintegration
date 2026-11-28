@@ -1,0 +1,55 @@
+export const LANGUAGES = [
+  { code: 'fr', label: 'Français' },
+  { code: 'ar', label: 'العربية' },
+  { code: 'en', label: 'English' },
+];
+
+export const translations = {
+  fr: {
+    search: 'Rechercher un produit...', menu: 'LA CARTE', discover: 'À découvrir', all: 'Tous', article: 'article', articles: 'articles', available: 'Disponible', unavailable: 'Non disponible', noResults: 'Aucun résultat', tryAgain: 'Essayez un autre mot ou une autre catégorie.', digital: 'Menu digital', address: 'Tunis, Tunisie', close: 'Fermer les détails', categories: 'Catégories du menu', chooseLang: 'Choisir la langue', results: 'Résultats',
+    table: 'Table', add: 'Ajouter', remove: 'Retirer un', addToOrder: 'Ajouter à ma commande',
+    viewOrder: 'Voir ma commande', myOrder: 'Ma commande', total: 'Total', empty: 'Votre commande est vide',
+    emptyHint: 'Ajoutez des produits depuis la carte.', noteLabel: 'Une précision pour la cuisine ?',
+    notePlaceholder: 'Par exemple : sans sucre', send: 'Envoyer la commande', sending: 'Envoi en cours…',
+    scanToOrder: 'Pour commander, scannez le QR code posé sur votre table.', badTable: 'Cette table est inconnue. Scannez à nouveau le QR code de votre table.',
+    errTable: 'Cette table est inconnue. Scannez à nouveau le QR code.', errUnavailable: "Un produit n'est plus disponible. Vérifiez votre commande.",
+    errTooMany: 'Trop de commandes en cours pour cette table. Appelez un serveur.', errServer: "La commande n'est pas partie. Vérifiez votre connexion puis réessayez.",
+    orderNo: 'Commande n°', newOrder: 'Nouvelle commande',
+    s_new: 'Reçue', s_accepted: 'Acceptée', s_preparing: 'En préparation', s_ready: 'Prête', s_done: 'Servie', s_cancelled: 'Annulée',
+    d_new: 'En attente du serveur', d_accepted: 'Le serveur a accepté votre commande', d_preparing: 'Votre commande se prépare', d_ready: 'Elle arrive à votre table', d_done: 'Bon appétit',
+    cancelledTitle: "La commande n'a pas pu être acceptée", cancelledText: 'Demandez à un serveur, il vous aidera.',
+    trackError: 'Le suivi ne répond plus. Nous réessayons…', items: 'Détail',
+  },
+  en: {
+    search: 'Search for a product...', menu: 'THE MENU', discover: 'Discover', all: 'All', article: 'item', articles: 'items', available: 'Available', unavailable: 'Unavailable', noResults: 'No results', tryAgain: 'Try another word or category.', digital: 'Digital menu', address: 'Tunis, Tunisia', close: 'Close details', categories: 'Menu categories', chooseLang: 'Choose language', results: 'Results',
+    table: 'Table', add: 'Add', remove: 'Remove one', addToOrder: 'Add to my order',
+    viewOrder: 'View my order', myOrder: 'My order', total: 'Total', empty: 'Your order is empty',
+    emptyHint: 'Add items from the menu.', noteLabel: 'Anything the kitchen should know?',
+    notePlaceholder: 'For example: no sugar', send: 'Send order', sending: 'Sending…',
+    scanToOrder: 'To order, scan the QR code on your table.', badTable: 'This table is unknown. Scan the QR code on your table again.',
+    errTable: 'This table is unknown. Scan the QR code again.', errUnavailable: 'An item is no longer available. Check your order.',
+    errTooMany: 'Too many open orders for this table. Please call a waiter.', errServer: "Your order didn't go through. Check your connection and try again.",
+    orderNo: 'Order #', newOrder: 'New order',
+    s_new: 'Received', s_accepted: 'Accepted', s_preparing: 'Preparing', s_ready: 'Ready', s_done: 'Served', s_cancelled: 'Cancelled',
+    d_new: 'Waiting for the waiter', d_accepted: 'The waiter accepted your order', d_preparing: 'Your order is being prepared', d_ready: 'On its way to your table', d_done: 'Enjoy',
+    cancelledTitle: "The order couldn't be accepted", cancelledText: 'Ask a waiter, they will help you.',
+    trackError: 'Tracking is not responding. Retrying…', items: 'Details',
+  },
+  ar: {
+    search: 'ابحث عن منتج...', menu: 'القائمة', discover: 'اكتشف', all: 'الكل', article: 'منتج', articles: 'منتجات', available: 'متوفر', unavailable: 'غير متوفر', noResults: 'لا توجد نتائج', tryAgain: 'جرّب كلمة أو فئة أخرى.', digital: 'قائمة رقمية', address: 'تونس، تونس', close: 'إغلاق التفاصيل', categories: 'فئات القائمة', chooseLang: 'اختر اللغة', results: 'النتائج',
+    table: 'طاولة', add: 'أضف', remove: 'أنقص واحدًا', addToOrder: 'أضف إلى طلبي',
+    viewOrder: 'عرض طلبي', myOrder: 'طلبي', total: 'المجموع', empty: 'طلبك فارغ',
+    emptyHint: 'أضف منتجات من القائمة.', noteLabel: 'هل من ملاحظة للمطبخ؟',
+    notePlaceholder: 'مثال: بدون سكر', send: 'إرسال الطلب', sending: 'جارٍ الإرسال…',
+    scanToOrder: 'لإرسال طلب، امسح رمز QR الموجود على طاولتك.', badTable: 'هذه الطاولة غير معروفة. امسح رمز QR الموجود على طاولتك مرة أخرى.',
+    errTable: 'هذه الطاولة غير معروفة. امسح رمز QR مرة أخرى.', errUnavailable: 'أحد المنتجات لم يعد متوفرًا. راجع طلبك.',
+    errTooMany: 'طلبات كثيرة قيد التنفيذ لهذه الطاولة. نادِ أحد النادلين.', errServer: 'لم يصل طلبك. تحقق من الاتصال ثم أعد المحاولة.',
+    orderNo: 'طلب رقم ', newOrder: 'طلب جديد',
+    s_new: 'تم الاستلام', s_accepted: 'تم القبول', s_preparing: 'قيد التحضير', s_ready: 'جاهز', s_done: 'تم التقديم', s_cancelled: 'ملغى',
+    d_new: 'بانتظار النادل', d_accepted: 'قبل النادل طلبك', d_preparing: 'طلبك قيد التحضير', d_ready: 'في طريقه إلى طاولتك', d_done: 'بالهناء والشفاء',
+    cancelledTitle: 'تعذّر قبول الطلب', cancelledText: 'اسأل أحد النادلين وسيساعدك.',
+    trackError: 'التتبّع لا يستجيب. نعيد المحاولة…', items: 'التفاصيل',
+  },
+};
+
+export const formatPrice = (price) => `${Number(price).toFixed(3)} DT`;

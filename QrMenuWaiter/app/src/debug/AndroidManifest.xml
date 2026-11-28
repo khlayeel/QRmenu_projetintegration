@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Uniquement pour les builds "debug" : autorise le HTTP simple (sans HTTPS) afin de parler
+    à FastAPI sur votre PC pendant le développement. Les builds "release" restent en HTTPS obligatoire.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application android:usesCleartextTraffic="true" />
+</manifest>

@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Thème clair unique : l'identité crème / vert pin n'a pas de version sombre. -->
+    <style name="Base.Theme.QrMenuWaiter" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/pine</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/pine_soft</item>
+        <item name="colorOnPrimaryContainer">@color/pine_deep</item>
+        <item name="colorSecondary">@color/status_new</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorSecondaryContainer">@color/pine_soft</item>
+        <item name="colorOnSecondaryContainer">@color/pine_deep</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorError">@color/status_cancelled</item>
+        <item name="android:colorBackground">@color/cream</item>
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+
+    <style name="Theme.QrMenuWaiter" parent="Base.Theme.QrMenuWaiter" />
+</resources>

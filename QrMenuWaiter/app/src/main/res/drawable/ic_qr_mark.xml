@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo : un QR code stylisé (3 repères + quelques modules) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#F6F1E8"
+        android:fillType="evenOdd"
+        android:pathData="M4,4h16v16H4z M8,8h8v8H8z M28,4h16v16H28z M32,8h8v8H32z M4,28h16v16H4z M8,32h8v8H8z" />
+    <path
+        android:fillColor="#E5B65F"
+        android:pathData="M10.5,10.5h3v3h-3z M34.5,10.5h3v3h-3z M10.5,34.5h3v3h-3z" />
+    <path
+        android:fillColor="#F6F1E8"
+        android:pathData="M28,28h6v6h-6z M36,28h8v4h-8z M36,34h4v10h-4z M28,36h6v8h-6z M42,36h2v8h-2z" />
+</vector>

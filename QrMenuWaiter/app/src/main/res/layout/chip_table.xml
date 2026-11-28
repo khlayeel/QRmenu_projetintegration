@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Table déplaçable (on la maintient puis on la dépose sur un serveur) -->
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Material3.Chip.Assist"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textColor="@color/pine_deep"
+    android:textStyle="bold"
+    app:chipBackgroundColor="@color/pine_soft"
+    app:chipStrokeWidth="0dp" />

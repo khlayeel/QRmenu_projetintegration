@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identité : vert pin + crème -->
+    <color name="pine">#16433B</color>
+    <color name="pine_deep">#0D302B</color>
+    <color name="pine_soft">#DCE8E4</color>
+    <color name="cream">#F6F1E8</color>
+    <color name="ink">#182522</color>
+    <color name="muted">#718078</color>
+
+    <!-- Statuts d'une commande (couleurs principales) -->
+    <color name="status_new">#E74C3C</color>
+    <color name="status_new_bg">#FDEDEC</color>
+    <color name="status_new_text">#922B21</color>
+
+    <color name="status_accepted">#E67E22</color>
+    <color name="status_accepted_bg">#FEF9E7</color>
+    <color name="status_accepted_text">#A04000</color>
+
+    <color name="status_preparing">#2980B9</color>
+    <color name="status_preparing_bg">#EBF5FB</color>
+    <color name="status_preparing_text">#1B4F72</color>
+
+    <color name="status_ready">#27AE60</color>
+    <color name="status_ready_bg">#E8F8F5</color>
+    <color name="status_ready_text">#117864</color>
+
+    <color name="status_done">#7F8C8D</color>
+    <color name="status_done_bg">#F2F4F4</color>
+    <color name="status_done_text">#515A5A</color>
+
+    <color name="status_cancelled">#C0392B</color>
+    <color name="status_cancelled_bg">#FDEDEC</color>
+    <color name="status_cancelled_text">#78281F</color>
+
+    <!-- Pastille "en direct" sur fond vert foncé -->
+    <color name="status_ready_light">#7ED4A6</color>
+
+    <!-- Fonds des encadrés -->
+    <color name="note_bg">#FBEFE9</color>
+    <color name="error_bg">#FBE9E5</color>
+    <color name="divider">#1F182522</color>
+</resources>

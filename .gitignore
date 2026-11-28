@@ -1,0 +1,25 @@
+# Generated build output and dependencies
+**/build/
+**/target/
+**/node_modules/
+**/dist/
+**/.gradle/
+**/__pycache__/
+**/.pytest_cache/
+
+# IDE and machine-specific files
+**/.idea/
+**/local.properties
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local databases, runtime uploads, and logs
+*.db
+*.db-*
+**/uploads/
+*.log

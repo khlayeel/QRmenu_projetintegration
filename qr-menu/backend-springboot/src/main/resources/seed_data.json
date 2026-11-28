@@ -1,0 +1,197 @@
+{
+ "cafe": {
+  "id": 1,
+  "name": {
+   "fr": "Café El Bahri",
+   "en": "El Bahri Café",
+   "ar": "مقهى البحري"
+  },
+  "description": {
+   "fr": "Un excellent café à Tunis",
+   "en": "A refined café in Tunis",
+   "ar": "مقهى مميز في تونس"
+  },
+  "logo": "/cafe-logo.svg",
+  "openingHours": "08:00 - 22:00"
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": {
+    "fr": "☕ Cafés",
+    "en": "☕ Coffee",
+    "ar": "☕ قهوة"
+   }
+  },
+  {
+   "id": 2,
+   "name": {
+    "fr": "🥤 Boissons",
+    "en": "🥤 Drinks",
+    "ar": "🥤 مشروبات"
+   }
+  },
+  {
+   "id": 3,
+   "name": {
+    "fr": "🥐 Pâtisseries",
+    "en": "🥐 Pastries",
+    "ar": "🥐 معجنات"
+   }
+  },
+  {
+   "id": 4,
+   "name": {
+    "fr": "🍰 Desserts",
+    "en": "🍰 Desserts",
+    "ar": "🍰 حلويات"
+   }
+  },
+  {
+   "id": 5,
+   "name": {
+    "fr": "🥪 Snacks",
+    "en": "🥪 Snacks",
+    "ar": "🥪 وجبات خفيفة"
+   }
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "categoryId": 1,
+   "name": {
+    "fr": "Cappuccino",
+    "en": "Cappuccino",
+    "ar": "كابتشينو"
+   },
+   "description": {
+    "fr": "Espresso avec lait mousseux",
+    "en": "Espresso with silky steamed milk",
+    "ar": "إسبريسو مع حليب رغوي"
+   },
+   "price": 4.5,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 2,
+   "categoryId": 1,
+   "name": {
+    "fr": "Espresso",
+    "en": "Espresso",
+    "ar": "إسبريسو"
+   },
+   "description": {
+    "fr": "Un espresso court et intense",
+    "en": "A short and intense espresso",
+    "ar": "إسبريسو قصير وقوي"
+   },
+   "price": 2.5,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e32?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 3,
+   "categoryId": 2,
+   "name": {
+    "fr": "Jus Orange",
+    "en": "Orange Juice",
+    "ar": "عصير برتقال"
+   },
+   "description": {
+    "fr": "Jus frais pressé",
+    "en": "Freshly squeezed juice",
+    "ar": "عصير برتقال طازج"
+   },
+   "price": 3,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 8,
+   "categoryId": 2,
+   "name": {
+    "fr": "Citronnade maison",
+    "en": "Homemade Lemonade",
+    "ar": "ليموناضة منزلية"
+   },
+   "description": {
+    "fr": "Citron frais, menthe et touche de fleur d’oranger",
+    "en": "Fresh lemon, mint and orange blossom",
+    "ar": "ليمون طازج ونعناع ولمسة من زهر البرتقال"
+   },
+   "price": 4,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 4,
+   "categoryId": 3,
+   "name": {
+    "fr": "Croissant",
+    "en": "Croissant",
+    "ar": "كرواسون"
+   },
+   "description": {
+    "fr": "Croissant frais du matin",
+    "en": "Fresh morning croissant",
+    "ar": "كرواسون طازج للصباح"
+   },
+   "price": 2,
+   "available": false,
+   "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 5,
+   "categoryId": 4,
+   "name": {
+    "fr": "Cheesecake pistache",
+    "en": "Pistachio Cheesecake",
+    "ar": "تشيز كيك بالفستق"
+   },
+   "description": {
+    "fr": "Crème légère, pistache et biscuit croustillant",
+    "en": "Silky cream, pistachio and crisp biscuit",
+    "ar": "كريمة خفيفة وفستق وبسكويت مقرمش"
+   },
+   "price": 7.5,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 6,
+   "categoryId": 4,
+   "name": {
+    "fr": "Gaufre El Bahri",
+    "en": "El Bahri Waffle",
+    "ar": "وافل البحري"
+   },
+   "description": {
+    "fr": "Gaufre chaude, miel et fruits de saison",
+    "en": "Warm waffle, honey and seasonal fruit",
+    "ar": "وافل ساخن مع العسل وفواكه موسمية"
+   },
+   "price": 6,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+   "id": 7,
+   "categoryId": 5,
+   "name": {
+    "fr": "Club Sandwich",
+    "en": "Club Sandwich",
+    "ar": "كلوب ساندويتش"
+   },
+   "description": {
+    "fr": "Poulet grillé, salade fraîche et sauce maison",
+    "en": "Grilled chicken, crisp salad and house sauce",
+    "ar": "دجاج مشوي وسلطة طازجة وصلصة خاصة"
+   },
+   "price": 9.5,
+   "available": true,
+   "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=82"
+  }
+ ]
+}

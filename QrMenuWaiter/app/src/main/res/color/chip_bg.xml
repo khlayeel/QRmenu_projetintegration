@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Puces de filtre : crème quand elles sont choisies, voile blanc sinon (sur l'en-tête vert). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/cream" android:state_checked="true" />
+    <item android:color="#1FFFFFFF" />
+</selector>
